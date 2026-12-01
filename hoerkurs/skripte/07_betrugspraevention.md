@@ -32,7 +32,7 @@ Die zentrale Botschaft: Fast alle Maschen setzen auf Täuschung am Telefon oder 
 
 ## Wer haftet? Die Rechtsprechung bis heute
 
-Wer trägt den Schaden, wenn ein Kunde getäuscht wurde? Die Regeln stehen im Bürgerlichen Gesetzbuch, in den Paragrafen sechshundertfünfundsiebzig u, v und w. Vereinfacht gilt: Bei einer nicht autorisierten Zahlung muss die Bank erstatten. Hat der Kunde aber grob fahrlässig gehandelt, kann er selbst haften.
+Wer trägt den Schaden, wenn ein Kunde getäuscht wurde? Die Regeln stehen im Bürgerlichen Gesetzbuch, in den Paragrafen sechshundertfünfundsiebzig u, v und w. Vereinfacht gilt: Bei einer nicht autorisierten Zahlung muss die Bank erstatten. Hat der Kunde aber grob fahrlässig gehandelt, kann er selbst haften. Achtung, diese vereinfachte Darstellung ist Hintergrundwissen und nicht im Original geprüft.
 
 Wichtig ist ein Urteil des Bundesgerichtshofs, kurz BGH, vom 22. Juli 2025. Es betraf eine Sparkasse und das Verfahren chipTAN. Die Kundin hatte einem angeblichen Bankmitarbeiter am Telefon mehrfach Transaktionsnummern durchgegeben. Und das, obwohl sie fast einen Tag Bedenkzeit hatte. Der BGH sah darin grobe Fahrlässigkeit. Die Klage der Kundin auf Erstattung scheiterte. Dass beim Login keine starke Kundenauthentifizierung verlangt worden war, trat dahinter zurück. Achtung, eine Quelle nennt abweichend eine Quote von zwanzig Prozent. Das sollten Sie im Urteilstext nachlesen.
 

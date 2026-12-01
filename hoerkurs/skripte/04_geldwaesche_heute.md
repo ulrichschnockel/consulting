@@ -28,7 +28,7 @@ Die Kernbotschaft dieses Abschnitts: Je höher das Risiko, desto tiefer muss die
 
 ## Verdachtsmeldung, Stillhaltefrist und Transparenzregister
 
-Jetzt kommt die Pflicht, an der sich die meisten Bußgelder entzünden: die Verdachtsmeldung nach Paragraf dreiundvierzig. Liegen Tatsachen vor, die auf Geldwäsche oder Terrorismusfinanzierung hindeuten, muss das Institut unverzüglich melden. Empfänger ist die Zentralstelle für Finanztransaktionsuntersuchungen beim Zoll. International heißt sie Financial Intelligence Unit, kurz FIU. Unverzüglich ist das entscheidende Wort. Eine Meldung, die wochenlang im Haus liegt, ist ein Verstoß, auch wenn sie inhaltlich gut ist.
+Jetzt kommt die Pflicht, an der sich die meisten Bußgelder entzünden: die Verdachtsmeldung nach Paragraf dreiundvierzig. Liegen Tatsachen vor, die auf Geldwäsche oder Terrorismusfinanzierung hindeuten, muss das Institut unverzüglich melden. Empfänger ist die Zentralstelle für Finanztransaktionsuntersuchungen beim Zoll. International heißt sie Financial Intelligence Unit, kurz FIU. Unverzüglich ist das entscheidende Wort.
 
 Mit der Meldung greift eine Stillhaltefrist nach Paragraf sechsundvierzig. Eine gemeldete Transaktion darf frühestens ausgeführt werden, wenn die FIU oder die Staatsanwaltschaft zugestimmt hat. Oder wenn der dritte Werktag abgelaufen ist. Wie ernst die Aufsicht das nimmt, zeigt ein Fall aus dem eigenen Sektor. Die BaFin verhängte 2023 gegen die Kreissparkasse Groß-Gerau ein Bußgeld von zehntausend Euro. Der Grund: Transaktionen wurden ausgeführt, obwohl bereits eine Verdachtsmeldung abgegeben war.
 

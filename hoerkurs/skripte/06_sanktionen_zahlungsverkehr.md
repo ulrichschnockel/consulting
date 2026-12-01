@@ -20,7 +20,7 @@ Die Kernbotschaft: Die Sanktionen werden laufend erweitert, und der Finanz- und 
 
 Die wichtigste Änderung für deutsche Banken kommt aus Berlin. Das Außenwirtschaftsgesetz, kurz AWG, wurde geändert, um eine EU-Richtlinie zur Strafbarkeit von Sanktionsverstößen umzusetzen. Der Bundestag hat die Novelle am 15. Januar 2026 beschlossen. Sie ist seit dem 6. Februar 2026 in Kraft. Geändert wurden vor allem die Paragrafen achtzehn und neunzehn des AWG und die Außenwirtschaftsverordnung.
 
-Vier Punkte sollten Sie kennen. Erstens: Verstöße, die bisher Ordnungswidrigkeiten waren, werden zu Straftaten. Zweitens: Wer verschleiert, um Finanzsanktionen zu umgehen, macht sich strafbar. Drittens: Auch leichtfertige Verstöße sind in bestimmten Fällen strafbar. Leichtfertig heißt, grob nachlässig. Man muss also nicht vorsätzlich handeln, um sich strafbar zu machen. Viertens: Die bisherige Schonfrist von zwei Tagen nach Veröffentlichung einer neuen Sanktionsverordnung entfällt. Eine Ausnahme gibt es nur für humanitäre Hilfe.
+Vier Punkte sollten Sie kennen. Erstens: Verstöße, die bisher Ordnungswidrigkeiten waren, werden zu Straftaten. Zweitens: Wer verschleiert, um Finanzsanktionen zu umgehen, macht sich strafbar. Drittens: Auch leichtfertige Verstöße sind in bestimmten Fällen strafbar. Leichtfertig bedeutet vereinfacht gesagt: grob nachlässig. Man muss also nicht vorsätzlich handeln, um sich strafbar zu machen. Viertens: Die bisherige Schonfrist von zwei Tagen nach Veröffentlichung einer neuen Sanktionsverordnung entfällt. Eine Ausnahme gibt es nur für humanitäre Hilfe.
 
 Hinzu kommt ein deutlich höherer Bußgeldrahmen für Unternehmen. Juristischen Personen drohen Geldbußen bis zu vierzig Millionen Euro.
 
