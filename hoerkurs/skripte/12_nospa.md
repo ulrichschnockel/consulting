@@ -2,7 +2,7 @@
 
 ## Einstieg
 
-Willkommen zu Lektion 12. In dieser Lektion geht es um Ihr neues Haus: die Nord-Ostsee Sparkasse, kurz Nospa, mit Hauptsitz in Flensburg. Regeln treffen immer auf ein Institut mit einer bestimmten Größe, Geschichte und Kundschaft. Das entscheidet, welche Erleichterungen die Nospa nutzen kann und wo ihre besonderen Risiken liegen.
+Willkommen zu Lektion zwölf. In dieser Lektion geht es um Ihr neues Haus: die Nord-Ostsee Sparkasse, kurz Nospa, mit Hauptsitz in Flensburg. Regeln treffen immer auf ein Institut mit einer bestimmten Größe, Geschichte und Kundschaft. Das entscheidet, welche Erleichterungen die Nospa nutzen kann und wo ihre besonderen Risiken liegen.
 
 Eine Vorbemerkung: Die Recherche konnte die Internetseiten der Nospa nicht direkt abrufen. Viele Angaben stammen aus Suchergebnissen, Wikipedia und Branchenportalen. Ich sage Ihnen jeweils, wie belastbar eine Angabe ist. Vor Ihrem Dienstantritt sollten Sie die wichtigsten Zahlen im Geschäftsbericht und im Offenlegungsbericht selbst nachlesen.
 

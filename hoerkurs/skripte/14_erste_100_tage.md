@@ -2,7 +2,7 @@
 
 ## Einstieg
 
-Willkommen zu Lektion 14, der letzten Lektion dieses Kurses. Jetzt geht es um Ihren Start. Sie beginnen bei der Nospa in einem ungünstigen und zugleich günstigen Moment. Ungünstig, weil sich zum Jahreswechsel und bis Juli 2027 viele Regeln ändern. Günstig, weil Sie in dieser Phase sofort sehen, wo das Haus steht. Dazu kommt die Rückholung der Compliance-Funktion. Sie gestalten also eine Funktion neu, statt nur Bestehendes zu verwalten.
+Willkommen zu Lektion vierzehn, der letzten Lektion dieses Kurses. Jetzt geht es um Ihren Start. Sie beginnen bei der Nospa in einem ungünstigen und zugleich günstigen Moment. Ungünstig, weil sich zum Jahreswechsel und bis Juli 2027 viele Regeln ändern. Günstig, weil Sie in dieser Phase sofort sehen, wo das Haus steht. Dazu kommt die Rückholung der Compliance-Funktion. Sie gestalten also eine Funktion neu, statt nur Bestehendes zu verwalten.
 
 Diese Lektion hat drei Lernziele. Erstens: Sie kennen einen Ablaufplan für die Tage eins bis hundert. Zweitens: Sie kennen die Fristen bis Juli 2027. Drittens: Sie wiederholen die wichtigsten Inhalte des ganzen Kurses.
 
@@ -32,13 +32,13 @@ Etwa ab Tag fünfundvierzig kommen Querschnittsthemen dazu: das Verzeichnis der 
 
 ## Tag einundsechzig bis hundert: Plan und erster Bericht
 
-In der dritten Phase bündeln Sie alles. Bis etwa Tag neunzig entsteht der Compliance-Jahresplan 2027. Er enthält einen Überwachungsplan, einen Schulungsplan und den Ressourcenbedarf. Gleichen Sie ihn mit „Risiken im Fokus 2027“ ab, dem Jahresbericht der Bundesanstalt für Finanzdienstleistungsaufsicht, kurz BaFin, zu ihren Schwerpunkten. Er wird für Januar 2027 erwartet.
+In der dritten Phase bündeln Sie alles. Bis etwa Tag neunzig entsteht der Compliance-Jahresplan 2027. Er enthält einen Überwachungsplan, einen Schulungsplan und den Ressourcenbedarf. Gleichen Sie ihn mit „Risiken im Fokus 2027“ ab, der jährlichen Veröffentlichung der Bundesanstalt für Finanzdienstleistungsaufsicht, kurz BaFin, zu ihren Risikoschwerpunkten. Sie wird für Januar 2027 erwartet.
 
 Zwischen Tag fünfundsiebzig und hundert schreiben Sie Ihren ersten eigenen Bericht an den Vorstand und an das Aufsichtsorgan. Er beschreibt die Lage, die Defizite, die Maßnahmen und die Ressourcen. Ziel ist ein Beschluss des Vorstands.
 
 ## Die Fristen bis Juli 2027
 
-Hier die wichtigsten Daten in zeitlicher Folge. Für den 16. Dezember 2026 ist der Kabinettsbeschluss zum neuen Geldwäschebekämpfungsgesetz geplant. Am 30. Dezember 2026 wird das Millionenkreditmeldewesen eingestellt. Mit Ablauf des 31. Dezember 2026 fallen die BAIT endgültig weg. Ab dem 1. Januar 2027 gelten die neuen MaRisk-Anforderungen und die europäischen Leitlinien zur Umwelt-Szenarioanalyse. Am 11. Januar 2027 endet die Frist für Stellungnahmen zur Neufassung der MaComp. Im Januar 2027 wird „Risiken im Fokus 2027“ erwartet. Am 10. Juli 2027 gilt die AMLR, und das neue deutsche Gesetz soll das Geldwäschegesetz ablösen. Ebenfalls im Juli 2027 ist die erste Meldung nach dem Kryptowerte-Steuertransparenzgesetz fällig. Die Quellen nennen den 31. Juli 2027.
+Hier die wichtigsten Daten in zeitlicher Folge. Für den 16. Dezember 2026 ist der Kabinettsbeschluss zum neuen Geldwäschebekämpfungsgesetz geplant. Am 30. Dezember 2026 wird das Millionenkreditmeldewesen eingestellt. Mit Ablauf des 31. Dezember 2026 fallen die BAIT endgültig weg. Ab dem 1. Januar 2027 gelten die neuen MaRisk-Anforderungen und die europäischen Leitlinien zur Umwelt-Szenarioanalyse. Am 11. Januar 2027 endet die Frist für Stellungnahmen zur Neufassung der MaComp. Im Januar 2027 wird „Risiken im Fokus 2027“ erwartet. Am 10. Juli 2027 gilt die AMLR, und das neue deutsche Gesetz soll das Geldwäschegesetz ablösen. 2027 ist auch die erste Meldung nach dem Kryptowerte-Steuertransparenzgesetz fällig. Quellen nennen dafür den 31. Juli 2027.
 
 Offen ist die europäische Zahlungsdiensteverordnung mit neuen Haftungsregeln bei Betrug. Zum Verfahrensstand widersprechen sich die Quellen.
 

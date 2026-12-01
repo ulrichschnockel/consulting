@@ -2,7 +2,7 @@
 
 ## Einstieg
 
-Willkommen zu Lektion 13. Diese Lektion ist ganz auf Ihre Situation zugeschnitten. Die Nospa hat ihre Compliance-Funktion bisher ausgelagert und holt sie nun ins eigene Haus zurück. Diese Information stammt aus Ihrem Umfeld, nicht aus unseren Quellen. In den Quellen ist weder dokumentiert, an wen ausgelagert war, noch welcher Umfang betroffen ist. Ob zum Beispiel nur die Compliance nach den Mindestanforderungen an das Risikomanagement, kurz MaRisk, ausgelagert war oder auch Teile der Geldwäscheprävention, klären Sie bitte im Haus.
+Willkommen zu Lektion dreizehn. Diese Lektion ist ganz auf Ihre Situation zugeschnitten. Die Nospa hat ihre Compliance-Funktion bisher ausgelagert und holt sie nun ins eigene Haus zurück. Diese Information stammt aus Ihrem Umfeld, nicht aus unseren Quellen. In den Quellen ist weder dokumentiert, an wen ausgelagert war, noch welcher Umfang betroffen ist. Ob zum Beispiel nur die Compliance nach den Mindestanforderungen an das Risikomanagement, kurz MaRisk, ausgelagert war oder auch Teile der Geldwäscheprävention, klären Sie bitte im Haus.
 
 Eine Rückholung ist mehr als ein Personalwechsel. Verträge enden, Daten wandern, Berichtswege ändern sich, und die Aufsicht will informiert sein. Wer dabei Lücken lässt, schafft genau die Schwachstellen, die Prüfer suchen.
 
@@ -10,11 +10,11 @@ Diese Lektion hat drei Lernziele. Erstens: Sie kennen die Rechtslage zur Auslage
 
 ## Die Rechtslage: Auslagerung bleibt erlaubt
 
-Zuerst eine wichtige Klarstellung. Die Rückholung ist rechtlich nicht vorgeschrieben. Auslagerungen sind nach dem Kreditwesengesetz, kurz KWG, und nach dem Modul AT 9 der MaRisk grundsätzlich zulässig. Nach der neuen MaRisk-Fassung vom 30. Juni 2026 darf die Compliance-Funktion laut einer Sekundärquelle sogar vollständig ausgelagert werden. Fundstelle wäre AT 9 Textziffer 5. Nach meinem Kenntnisstand war die vollständige Auslagerung früher vor allem für kleinere Institute gedacht. Achtung, dieser Punkt ist noch nicht im Original geprüft. Lesen Sie AT 9 in der aktuellen Fassung selbst nach.
+Zuerst eine wichtige Klarstellung. Die Rückholung ist rechtlich nicht vorgeschrieben. Auslagerungen sind nach dem Kreditwesengesetz, kurz KWG, und nach dem Modul AT neun der MaRisk grundsätzlich zulässig. Nach der neuen MaRisk-Fassung vom 30. Juni 2026 darf die Compliance-Funktion laut einer Sekundärquelle sogar vollständig ausgelagert werden. Fundstelle wäre AT neun, Textziffer fünf. Nach meinem Kenntnisstand war die vollständige Auslagerung früher vor allem für kleinere Institute gedacht. Achtung, dieser Punkt ist noch nicht im Original geprüft. Lesen Sie AT neun in der aktuellen Fassung selbst nach.
 
 Auch im Geldwäscherecht können Sicherungsmaßnahmen auf Dritte übertragen werden, etwa an Verbundpartner. Dabei gilt überall derselbe Grundsatz: Die Aufgabe kann man auslagern, die Verantwortung nicht. Sie bleibt beim Vorstand.
 
-Noch ein Hinweis. Die neue MaRisk regelt Auslagerungen im IT-Bereich fast nur noch über Verweise auf die europäische Verordnung über die digitale operationale Resilienz, kurz DORA. Eine Compliance-Dienstleistung ist aber vor allem eine fachliche Auslagerung. Welche Anforderungen dafür im neuen AT 9 stehen, prüfen Sie bitte im Original.
+Noch ein Hinweis. Die neue MaRisk regelt Auslagerungen im IT-Bereich fast nur noch über Verweise auf die europäische Verordnung über die digitale operationale Resilienz, kurz DORA. Eine Compliance-Dienstleistung ist aber vor allem eine fachliche Auslagerung. Welche Anforderungen dafür im neuen AT neun stehen, prüfen Sie bitte im Original.
 
 Die Kernbotschaft: Die Rückholung ist eine bewusste Entscheidung des Hauses, keine Pflicht.
 
@@ -92,7 +92,7 @@ Frage eins: Ist die Rückholung der Compliance-Funktion rechtlich vorgeschrieben
 
 [PAUSE]
 
-Antwort: Nein. Auslagerungen bleiben nach KWG und MaRisk AT 9 zulässig. Laut einer Sekundärquelle ist sogar die vollständige Auslagerung erlaubt. Die Rückholung ist eine strategische Entscheidung des Hauses.
+Antwort: Nein. Auslagerungen bleiben nach KWG und MaRisk AT neun zulässig. Laut einer Sekundärquelle ist sogar die vollständige Auslagerung erlaubt. Die Rückholung ist eine strategische Entscheidung des Hauses.
 
 Frage zwei: Nennen Sie drei Treiber für die Rückholung.
 
